@@ -2,7 +2,7 @@
 
 A responsive website for Troks Detailing, an auto detailing studio (polishing, ceramic coating and interior cleaning) in Riga, Latvia. Built from scratch with HTML, CSS and vanilla JavaScript, without frameworks.
 
-**[Live site](https://YOUR-USERNAME.github.io/troks-detailing/)**
+**[Live site](https://https://dizmaures.github.io/troks-detailing/)**
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
@@ -10,7 +10,7 @@ A responsive website for Troks Detailing, an auto detailing studio (polishing, c
 ![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-222222?style=flat-square&logo=githubpages&logoColor=white)
 
 <p align="center">
-  <img src="screenshots/home-desktop.png" width="49%" alt="Home page, desktop"/>
+  <img src="screenshots/unnamed.png" width="49%" alt="Home page, desktop"/>
   <img src="screenshots/reviews-desktop.png" width="49%" alt="Google reviews section, desktop"/>
 </p>
 <p align="center">
