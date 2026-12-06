@@ -10,7 +10,7 @@ A responsive website for Troks Detailing, an auto detailing studio (polishing, c
 ![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-222222?style=flat-square&logo=githubpages&logoColor=white)
 
 <p align="center">
-  <img src="FILENAME.png" width="80%" alt="Troks Detailing website"/>
+  <img src="unnamed.png" width="80%" alt="Troks Detailing website"/>
 </p>
 
 ## Features
