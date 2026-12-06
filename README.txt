@@ -10,13 +10,9 @@ A responsive website for Troks Detailing, an auto detailing studio (polishing, c
 ![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-222222?style=flat-square&logo=githubpages&logoColor=white)
 
 <p align="center">
-  <img src="screenshots/home-desktop.png" width="49%" alt="Home page, desktop"/>
-  <img src="screenshots/reviews-desktop.png" width="49%" alt="Google reviews section, desktop"/>
+  <img src="unnamed"/>
 </p>
-<p align="center">
-  <img src="screenshots/booking-mobile.png" width="24%" alt="Price list and booking, mobile"/>
-  <img src="screenshots/home-mobile.png" width="24%" alt="Home page with contact bar, mobile"/>
-</p>
+
 
 ## Features
 
